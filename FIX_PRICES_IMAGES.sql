@@ -1,0 +1,22 @@
+USE clickmart_db;
+
+UPDATE products SET price=1890.00, image='https://images.pexels.com/photos/1545998/pexels-photo-1545998.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-PK-001';
+UPDATE products SET price=690.00, image='https://images.pexels.com/photos/1342529/pexels-photo-1342529.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-BT-002';
+UPDATE products SET price=1250.00, image='https://images.pexels.com/photos/1123262/pexels-photo-1123262.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-LN-003';
+UPDATE products SET price=980.00, image='https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-TT-004';
+UPDATE products SET price=450.00, image='https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-MG-005';
+UPDATE products SET price=1690.00, image='https://images.pexels.com/photos/1037995/pexels-photo-1037995.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-BL-006';
+UPDATE products SET price=590.00, image='https://images.pexels.com/photos/984619/pexels-photo-984619.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-HT-007';
+UPDATE products SET price=890.00, image='https://images.pexels.com/photos/3735149/pexels-photo-3735149.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-ST-008';
+UPDATE products SET price=3490.00, image='https://images.pexels.com/photos/1365425/pexels-photo-1365425.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-BP-009';
+UPDATE products SET price=1190.00, image='https://images.pexels.com/photos/1251175/pexels-photo-1251175.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-BT-010';
+UPDATE products SET price=4890.00, image='https://images.pexels.com/photos/2422265/pexels-photo-2422265.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-TN-011';
+UPDATE products SET price=2490.00, image='https://images.pexels.com/photos/1687845/pexels-photo-1687845.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-SL-012';
+UPDATE products SET price=1590.00, image='https://images.pexels.com/photos/6271625/pexels-photo-6271625.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-CH-013';
+UPDATE products SET price=990.00, image='https://images.pexels.com/photos/1090638/pexels-photo-1090638.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-HD-014';
+UPDATE products SET price=790.00, image='https://images.pexels.com/photos/934673/pexels-photo-934673.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-PL-015';
+UPDATE products SET price=490.00, image='https://images.pexels.com/photos/7671166/pexels-photo-7671166.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-WB-016';
+UPDATE products SET price=2890.00, image='https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-JK-017';
+UPDATE products SET price=1490.00, image='https://images.pexels.com/photos/17216357/pexels-photo-17216357.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-KM-018';
+UPDATE products SET price=1890.00, image='https://images.pexels.com/photos/1008155/pexels-photo-1008155.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-CB-019';
+UPDATE products SET price=690.00, image='https://images.pexels.com/photos/3735641/pexels-photo-3735641.jpeg?auto=compress&cs=tinysrgb&w=600&h=600&fit=crop' WHERE id='FW-TB-020';
